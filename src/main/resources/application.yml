@@ -1,0 +1,12 @@
+spring:
+  application:
+
+    name: product-ms-v2
+  profiles:
+    # El perfil activo
+    active: dev
+
+  config:
+    import: "configserver:http://ms-config-server:8888"
+  kafka:
+    bootstrap-servers: kafka-broker:9092
